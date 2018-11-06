@@ -1,6 +1,6 @@
 # Welcome to Rolling Scopes Short Track
 
-### Tasks and deadlines schedule [here](https://docs.google.com/spreadsheets/d/1n4jKDP-626brP-gJy8eDOqJ2M78SeITqiLENMlgNklg/edit?usp=sharing)
+### Tasks and deadlines schedule [here](https://docs.google.com/spreadsheets/d/1n4jKDP-626brP-gJy8eDOqJ2M78SeITqiLENMlgNklg)
 
 ### Score [here](https://docs.google.com/spreadsheets/d/1_5-nAn8OALgIqcWDPmIGB8iGDnSFXAJ1pDm1MODebCE)
 
