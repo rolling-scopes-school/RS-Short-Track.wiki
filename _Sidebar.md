@@ -7,3 +7,5 @@
 **[2. Javascript Classes & Inheritance](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/2.-Javascript-Classes-&-Inheritance)**
 
 **[3. Custom lodash](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/3.-Custom-Lodash)**
+
+**[4. Cyclic menu](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Cyclic-menu)**
