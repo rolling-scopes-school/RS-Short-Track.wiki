@@ -11,3 +11,5 @@
 **[4. Cyclic menu](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Cyclic-menu)**
 
 **[5. Auto Complete](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-Auto-Complete)**
+
+**[6. Autocomplete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Autocomplete-UI)**
