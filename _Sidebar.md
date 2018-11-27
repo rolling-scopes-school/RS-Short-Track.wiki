@@ -14,4 +14,4 @@
 
 **[6. Autocomplete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Autocomplete-UI)**
 
-**[7. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-Chat)
+**[7. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-Chat)**
