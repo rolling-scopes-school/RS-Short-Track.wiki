@@ -16,4 +16,4 @@
 
 **[7. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-Chat)**
 
-[8. Wunderlist: 1. Auth](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/8.-Wunderlist:-1.-Auth)
+**[8. Wunderlist: 1. Auth](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/8.-Wunderlist:-1.-Auth)**
