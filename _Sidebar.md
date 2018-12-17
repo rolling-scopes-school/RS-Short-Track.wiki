@@ -18,4 +18,4 @@
 
 **[8. Wunderlist: 1. Auth](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/8.-Wunderlist:-1.-Auth)**
 
-**[8. Workshop: TDD](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/Workshop:-Testing-Javascript-Applications)**
+**[9. Workshop: TDD](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/Workshop:-Testing-Javascript-Applications)**
