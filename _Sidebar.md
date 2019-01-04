@@ -22,4 +22,4 @@
 
 **[10. Wunderlist: 2. React Auth](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/9.-Wunderlist:-2.-React-Auth)**
 
-https://github.com/rolling-scopes-school/RS-Short-Track/wiki/Wunderlist:-3.-REST
+**[11. Wunderlist: 3. REST](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/Wunderlist:-3.-REST)**
