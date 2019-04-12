@@ -3,3 +3,5 @@
 **[0. Readme](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/1.-Readme)**
 
 **[1. Auto Complete](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/1.-Auto-Complete)**
+
+**[2. Javascript Classes&Inheritance](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/2.-Javascript-Classes-&-Inheritance)**
