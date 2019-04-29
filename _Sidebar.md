@@ -9,3 +9,5 @@
 **[3. Custom Lodash](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/3.-Custom-Lodash)**
 
 **[4. Cyclic menu](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Cyclic-menu)**
+
+**[6. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Chat)**
