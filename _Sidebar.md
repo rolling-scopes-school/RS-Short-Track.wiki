@@ -10,4 +10,6 @@
 
 **[4. Cyclic menu](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Cyclic-menu)**
 
+**[5. Auto Complete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-Autocomplete-UI)**
+
 **[6. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Chat)**
