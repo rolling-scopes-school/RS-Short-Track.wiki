@@ -13,3 +13,5 @@
 **[5. Auto Complete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-Autocomplete-UI)**
 
 **[6. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Chat)**
+
+**[7. JS Assigments](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-JS-assignments)**
