@@ -2,7 +2,7 @@
 
 Deadline         | Folder Name      |Branch          | Coefficient
 -----------------|------------------|----------------|--------------
-04.06.2019 23:59 |catalogue-p1        |catalogue-p1            | 0.9
+04.06.2019 23:59 |catalogue        |catalogue-p1            | 0.9
 
 Implement a catalogue representation based on React/Redux and simple Node REST API with the mocked catalogue data.
 
