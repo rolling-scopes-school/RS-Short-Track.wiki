@@ -15,3 +15,7 @@
 **[6. Chat](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Chat)**
 
 **[7. JS Assigments](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-JS-assignments)**
+
+**[8. FINAL:-Catalogue.-P.1-React-Client](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/FINAL:-Catalogue.-P.1-React-Client)**
+
+
