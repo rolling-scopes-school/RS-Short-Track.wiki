@@ -1,6 +1,6 @@
 # Welcome to Rolling Scopes Short Track
 
-### Tasks and deadlines schedule [here](https://docs.google.com/spreadsheets/d/1n4jKDP-626brP-gJy8eDOqJ2M78SeITqiLENMlgNklg)
+### Tasks and deadlines schedule [here](https://docs.google.com/spreadsheets/d/1CSIzQ-TQl1gRa2mkX9AmPee5p4PdUFYHeUHe9CpPXPM)
 
 ### Git guidelines [here](https://github.com/rolling-scopes-school/lectures/blob/master/lectures/git.md)
 
