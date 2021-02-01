@@ -6,4 +6,4 @@
 **[3. Custom lodash](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/3.-Custom-Lodash)**  
 **[4. Autocomplete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Autocomplete-UI)**  
 **[5. (EXTRA) Custom addEventListener](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-%5BEXTRA%5D-Custom-addEventListener)**  
-
+**[6. Load](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Load)**  
