@@ -7,3 +7,4 @@
 **[4. Autocomplete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Autocomplete-UI)**  
 **[5. (EXTRA) Custom addEventListener](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-%5BEXTRA%5D-Custom-addEventListener)**  
 **[6. Load](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Load)**  
+**[7. Things 1](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-Things-BE-v1)**  
