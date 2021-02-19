@@ -10,5 +10,4 @@
 **[7. Things 1](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-Things-BE-v1)**  
 **[8. Things React](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/8.-Things-react)**  
 **[9. HTML/CSS](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/9.-HTML-CSS-workshop)**  
-
-
+**[10. Things React 2](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/10.-Things-React-v2)**  
