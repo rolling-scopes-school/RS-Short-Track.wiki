@@ -12,3 +12,5 @@
 **[9. HTML/CSS](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/9.-HTML-CSS-workshop)**  
 **[10. Things React 2](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/10.-Things-React-v2)**  
 **[11. Things BE Mongo](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/11.-Things-BE-Mongo)**  
+**[12. How browser works](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/12.-How-browser-works%3F)**  
+
