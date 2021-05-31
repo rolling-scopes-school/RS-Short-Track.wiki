@@ -4,7 +4,9 @@
 **[1. Autoсomplete](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/1.-Auto-Complete)**  
 **[2. Deep Copy](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/2.-Deep-copy)**    
 **[3. Classes & Inheritance](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/3.-Javascript-Classes-&-Inheritance)**  
-**[4. Custom Lodash](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Custom-Lodash)**
+**[4. Custom Lodash](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Custom-Lodash)**  
+**[5. Autocomplete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-Autocomplete-UI)**  
+**[6. Cyclic menu](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-Cyclic-menu)**  
 
 
 
