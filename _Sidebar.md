@@ -7,6 +7,9 @@
 **[4. Custom Lodash](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/4.-Custom-Lodash)**  
 **[5. Autocomplete UI](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/5.-Autocomplete-UI)**  
 **[6. Cyclic menu](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/6.-Cyclic-menu)**  
+**[7. Load](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/7.-Load)**  
+**[8. TODO List BE](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/8.-TODO-List-BE)**  
+
 
 
 
