@@ -2,6 +2,8 @@
 
 **[0. Readme](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/0.-Readme)**  
 **[1. Autocomplete](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/1.-Auto-Complete)**  
+**[2. Deep Copy](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/2.-Deep-copy)**  
+**[3. Javascript Classes & Inheritance](https://github.com/rolling-scopes-school/RS-Short-Track/wiki/3.-Javascript-Classes-&-Inheritance)**  
 
 
 
